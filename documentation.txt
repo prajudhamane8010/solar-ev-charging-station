@@ -1,0 +1,11 @@
+Solar EV Charging Station Documentation
+
+Modules:
+1. Solar Monitoring
+2. EV Charging System
+3. Dashboard
+4. Alert Notifications
+5. Database Management
+
+Objective:
+To provide efficient solar-powered EV charging.
